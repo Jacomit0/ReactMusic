@@ -1,0 +1,67 @@
+.App {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.header h1 {
+  color: #032a80;
+}
+
+.search-bar {
+  margin: 1rem 0;
+}
+
+.search-bar input {
+  padding: 0.5rem;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  background-color: #032a80;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.song-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.song-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 180px;
+  padding: 1rem;
+}
+
+.song-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.song-card button {
+  margin-top: 0.5rem;
+  background-color: #032a80;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.song-card button:hover {
+  background-color: #021c59;
+}

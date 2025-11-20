@@ -1,23 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from 'react';
+import Header from './components/Header';
+import SearchBar from './components/SearchBar';
+import SongList from './components/SongList';
+import { searchSongs } from './api/musicApi';
+import './styles/App.css';
 
 function App() {
+  const [songs, setSongs] = useState([]);
+
+  const handleSearch = async (query) => {
+    const results = await searchSongs(query);
+    setSongs(results);
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <SearchBar onSearch={handleSearch} />
+      <SongList songs={songs} />
     </div>
   );
 }
